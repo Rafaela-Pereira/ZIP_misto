@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_zip_dummy_coding",
+  "source_file": "modelagem.sas",
+  "source_blob_sha": "77aa9cd6cd604a15eb7097b7cc5193e91ca73679",
+  "source_commit": "34ad8b20be2705f412afbbfa4554333d89285fef",
+  "notes": "First DATA step of modelagem.sas (dados_trat: treatment 1-6 to 0/1 dummies t1-t6), byte-identical; autoexec builds 'dados' from 90 rows sampled from incidenciacsv.csv (reps 1-3, odd days) with ramo = tratamento*100+repeticao."
+}
