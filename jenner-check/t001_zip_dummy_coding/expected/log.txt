@@ -1,0 +1,131 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample of incidenciacsv.csv (reps 1-3, days 1,3,5,7,9) as the 'dados' input the script reads */
+5          data dados;
+6            input tratamento repeticao dia incidencia total;
+7            ramo = tratamento*100 + repeticao;
+8            datalines;
+99         ;
+100        run;
+NOTE: DATA WORK.DADOS
+
+NOTE: Processing inline DATALINES (90 lines)
+
+NOTE: The data set WORK.DADOS has 90 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+101
+102        Data dados_trat;
+103
+104        set dados;
+105
+106           if (tratamento= 1) then do;
+107
+108              t1 = 1;
+109
+110              t2 = 0;
+111
+112               t3 = 0;
+113
+114               t4 = 0;
+115
+116               t5=  0;
+117
+118               t6=  0;
+119
+120           end;
+121
+122           else if (tratamento= 2) then do;
+123
+124           t1 = 0;
+125
+126           t2 = 1;
+127
+128           t3 = 0;
+129
+130           t4 = 0;
+131
+132           t5=  0;
+133
+134           t6=  0;
+135
+136           end;
+137
+138            else if (tratamento= 3) then do;
+139
+140           t1 = 0;
+141
+142           t2 = 0;
+143
+144           t3 = 1;
+145
+146           t4 = 0;
+147
+148           t5=  0;
+149
+150           t6=  0;
+151
+152           end;
+153
+154              else if (tratamento= 4) then do;
+155
+156           t1 = 0;
+157
+158           t2 = 0;
+159
+160           t3 = 0;
+161
+162           t4 = 1;
+163
+164           t5=  0;
+165
+166           t6=  0;
+167
+168           end;
+169
+170                 else if (tratamento= 5) then do;
+171
+172           t1 = 0;
+173
+174           t2 = 0;
+175
+176           t3 = 0;
+177
+178           t4 = 0;
+179
+180           t5=  1;
+181
+182           t6=  0;
+183
+184           end;
+185
+186            else  do;
+187
+188           t1 = 0;
+189
+190           t2 = 0;
+191
+192           t3 = 0;
+193
+194           t4 = 0;
+195
+196           t5=  0;
+197
+198           t6=  1;
+199
+200           end;
+201
+202
+203
+204        run;
+NOTE: DATA WORK.DADOS_TRAT
+
+
+NOTE: There were 90 observations read from the data set WORK.DADOS.
+NOTE: The data set WORK.DADOS_TRAT has 90 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-28T12:28:20.677631Z",
+  "_captured_run_id": "r_8ab4a2b34dc34ad3b0168e1a6f5babe7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DADOS has 90 observations and 6 variables.",
+    "NOTE: The data set WORK.DADOS_TRAT has 90 observations and 12 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
